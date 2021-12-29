@@ -2,7 +2,7 @@
 
 ## Init Data Callback Function
 
-```vb
+```freebasic
 ' ZmqFreeFnProc
 Sub ZmqFreeFnProc(Byval data_ As Any Ptr, Byval hint_ As Any Ptr)
 
@@ -11,7 +11,7 @@ End Sub
 
 ## Msg Init
 
-```vb
+```freebasic
 #Include "../Core/ZeroMQ.bi"
 
 Dim lpszLibZmqDll As String = "libzmq.dll"
@@ -30,7 +30,7 @@ End If
 
 ## Msg InitData
 
-```vb
+```freebasic
 #Include "../Core/ZeroMQ.bi"
 
 Dim lpszLibZmqDll As String = "libzmq.dll"
@@ -61,7 +61,7 @@ End If
 
 ## Msg Init (ZMQ Wrapper)
 
-```vb
+```freebasic
 #Include "../../Core/Enums.bi"
 #Include "../../Core/ZeroMQWrapper.bi"
 
@@ -81,7 +81,7 @@ End If
 
 ## Msg InitData (ZMQ Wrapper)
 
-```vb
+```freebasic
 #Include "../../Core/Enums.bi"
 #Include "../../Core/ZeroMQWrapper.bi"
 
